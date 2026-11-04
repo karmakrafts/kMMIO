@@ -12,9 +12,10 @@
 ### Changed
 
 - Updated to Gradle 9.8.2
-- Updated to AGP 9.4.1
-- Updated to Karma Conventions 1.23.0.315-SNAPSHOT
+- Updated to AGP 9.5.0
+- Updated to Karma Conventions 1.23.0.317-SNAPSHOT
 - Updated to Kotlin 2.5.0-Beta2
+- Updated to kotlinx.io 0.9.2
 - Updated to Dokka 2.3.0-Beta
 - Updated to NMCP 1.6.2
 
