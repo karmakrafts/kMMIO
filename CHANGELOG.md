@@ -11,7 +11,7 @@
 
 ### Changed
 
-- Updated to Gradle 9.8.2
+- Updated to Gradle 9.9.3
 - Updated to AGP 9.5.0
 - Updated to Karma Conventions 1.23.0.317-SNAPSHOT
 - Updated to Kotlin 2.5.0-Beta2
