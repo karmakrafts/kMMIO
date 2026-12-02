@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [2.4.0]
+
 ### Added
 
 - Android host and device tests
